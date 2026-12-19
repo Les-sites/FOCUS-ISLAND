@@ -1,0 +1,14 @@
+FOCUS ISLAND — obtenir le fichier EXE (sans Visual Studio)
+
+1. Crée un compte GitHub si tu n'en as pas : https://github.com/
+2. Sur GitHub, clique sur + puis New repository.
+3. Nom : FOCUS-ISLAND ; choisis Public ; clique sur Create repository.
+4. Sur la page du dépôt, clique sur "Add file" puis "Upload files".
+5. Décompresse le ZIP téléchargé et glisse TOUS les fichiers et dossiers qu'il contient dans la page GitHub (y compris le dossier .github). Clique sur Commit changes.
+6. Ouvre l'onglet Actions du dépôt.
+7. Clique sur "Construire FOCUS ISLAND pour Windows", puis "Run workflow", puis encore "Run workflow".
+8. Attends que la compilation soit terminée (coche verte). Ouvre l'exécution, descends à Artifacts et télécharge FOCUS-ISLAND-Windows-x64.
+9. Décompresse ce téléchargement : tu trouveras FocusIsland.exe. Double-clique dessus.
+
+Important : cette compilation est effectuée sur une machine Windows de GitHub. Le fichier EXE est autonome et ne demande pas d'installer .NET.
+Si GitHub affiche une erreur, envoie-moi une capture d'écran.
